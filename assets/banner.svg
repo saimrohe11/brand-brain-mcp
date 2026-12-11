@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Brand Brain MCP — Zero-Dependency Multi-Brand Truth Vault and MCP Server">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B" />
+      <stop offset="55%" stop-color="#111115" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <radialGradient id="crimson-glow" cx="76%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.28" />
+      <stop offset="48%" stop-color="#991B1B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="secondary-glow" cx="16%" cy="82%" r="45%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="arch-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#27272A" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0" />
+      <stop offset="25%" stop-color="#DC2626" stop-opacity="0.9" />
+      <stop offset="75%" stop-color="#EF4444" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Base & Grid -->
+  <rect width="1200" height="300" fill="url(#bg-grad)" rx="12" />
+  <rect width="1200" height="300" fill="url(#arch-grid)" rx="12" />
+  <rect width="1200" height="300" fill="url(#crimson-glow)" rx="12" />
+  <rect width="1200" height="300" fill="url(#secondary-glow)" rx="12" />
+
+  <!-- Precision Frame -->
+  <rect x="1" y="1" width="1198" height="298" fill="none" stroke="#27272A" stroke-width="1.5" rx="12" />
+  <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)" />
+
+  <!-- Right-side MCP Hub & Provenance Seal Graphic -->
+  <g transform="translate(1035, 134)">
+    <circle cx="0" cy="0" r="82" fill="#111115" fill-opacity="0.72" stroke="#27272A" stroke-width="1.4" />
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#27272A" stroke-width="1.5" stroke-dasharray="6 4" />
+    <!-- Spoke Connections -->
+    <line x1="0" y1="-22" x2="-46" y2="-38" stroke="#EF4444" stroke-width="1.6" stroke-opacity="0.75" />
+    <line x1="0" y1="-22" x2="46" y2="-38" stroke="#EF4444" stroke-width="1.6" stroke-opacity="0.75" />
+    <line x1="0" y1="22" x2="0" y2="54" stroke="#10B981" stroke-width="1.6" stroke-opacity="0.85" />
+    <circle cx="-46" cy="-38" r="6" fill="#18181B" stroke="#EF4444" stroke-width="1.5" />
+    <circle cx="46" cy="-38" r="6" fill="#18181B" stroke="#EF4444" stroke-width="1.5" />
+    <circle cx="0" cy="54" r="6" fill="#18181B" stroke="#10B981" stroke-width="1.5" />
+    <!-- Center Vault Badge -->
+    <rect x="-42" y="-22" width="84" height="44" rx="8" fill="#18181B" stroke="#EF4444" stroke-width="1.5" />
+    <text x="0" y="-2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="800" fill="#FAFAFA">MCP 2.0</text>
+    <text x="0" y="13" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#EF4444">TRUTH VAULT</text>
+  </g>
+
+  <!-- Status Pill -->
+  <g transform="translate(64, 44)">
+    <rect x="0" y="0" width="490" height="28" rx="14" fill="#18181B" stroke="#DC2626" stroke-opacity="0.65" stroke-width="1" />
+    <circle cx="18" cy="14" r="4.5" fill="#EF4444" />
+    <text x="32" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.3" fill="#F4F4F5">
+      MCP SERVER // BRAND TRUTH VAULT // ZERO-HALLUCINATION
+    </text>
+  </g>
+
+  <!-- Main Hero Title -->
+  <text x="64" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#FAFAFA">
+    BRAND BRAIN <tspan fill="#EF4444">MCP</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="66" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="18" font-weight="400" fill="#A1A1AA">
+    Zero-dependency Model Context Protocol server wiring verified brand proof into your AI growth stack
+  </text>
+
+  <!-- Bottom Divider & Metadata Bar -->
+  <line x1="64" y1="234" x2="1136" y2="234" stroke="#27272A" stroke-width="1" />
+  <text x="64" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#71717A">
+    STDIO + STREAMABLE HTTP  &#8226;  2026-07-28 SPEC  &#8226;  CLAUDE CODE  &#8226;  ANTIGRAVITY
+  </text>
+  <text x="1136" y="264" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1" fill="#EF4444">
+    ZERO DEPENDENCIES // NODE 18+
+  </text>
+</svg>

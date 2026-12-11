@@ -1,0 +1,101 @@
+{
+  "lastSyncedAt": "2026-12-10T11:30:00.000Z",
+  "competitors": [
+    {
+      "domain": "rivalpulse.example",
+      "origin": "https://rivalpulse.example",
+      "homepageUrl": "https://rivalpulse.example/",
+      "lastSyncedAt": "2026-12-10T10:00:00.000Z",
+      "sourceRepo": "saimrohe11/competitor-xray",
+      "scores": {
+        "copyStrengthScore": 68,
+        "conversionArchitectureScore": 72,
+        "seoGeoReadinessScore": 80,
+        "vulnerabilityScore": 31
+      },
+      "heroH1": "Spot Funnel Drop-Offs Across Your Checkout Pages",
+      "heroSubheadline": "Connect your storefront in 3 minutes and replay real user friction sessions without engineering sprints.",
+      "heroPrimaryCta": "Start 14-Day Free Trial",
+      "pricingSummary": "Transparent USD tiers ($79–$249/mo), 14-day free trial, zero money-back guarantee published.",
+      "weaknesses": [
+        {
+          "id": "missing-risk-reversal",
+          "severity": "high",
+          "category": "Pricing & Risk Reversal",
+          "finding": "Zero money-back guarantee published on RivalPulse pricing pages.",
+          "evidenceSnippet": "0 guarantee/refund clauses extracted across pricing copy",
+          "sourceUrl": "https://rivalpulse.example/pricing",
+          "counterPlay": "Lead with AcmeCloud's 30-day unconditional money-back guarantee on pricing & hero subheads."
+        },
+        {
+          "id": "no-ab-testing-stack",
+          "severity": "medium",
+          "category": "MarTech & Experimentation",
+          "finding": "No client-side A/B testing scripts detected on RivalPulse.",
+          "evidenceSnippet": "0 A/B testing tools detected",
+          "sourceUrl": "https://rivalpulse.example/",
+          "counterPlay": "Run weekly PXL conversion experiments to out-iterate RivalPulse."
+        }
+      ],
+      "mustAvoidCliches": [
+        "actionable insights",
+        "streamline"
+      ],
+      "martechDetected": [
+        "Google Analytics 4 (GA4)",
+        "Google Tag Manager (GTM)",
+        "Meta Pixel (Facebook/Instagram)",
+        "LinkedIn Insight Tag",
+        "HubSpot Marketing/CRM"
+      ],
+      "scoreHistory": [
+        {
+          "syncedAt": "2026-12-10T10:00:00.000Z",
+          "copyStrengthScore": 68,
+          "conversionArchitectureScore": 72,
+          "seoGeoReadinessScore": 80,
+          "vulnerabilityScore": 31
+        }
+      ]
+    }
+  ],
+  "ownSiteAudits": [
+    {
+      "domain": "acmecloud.example",
+      "lastSyncedAt": "2026-12-10T11:30:00.000Z",
+      "sourceRepo": "saimrohe11/growth-diff-engine",
+      "overallScore": 94,
+      "overallGrade": "S",
+      "mode": "competitive_diff",
+      "pillarScores": {
+        "conversion": 23.5,
+        "copy": 23.8,
+        "seo_geo": 15.0,
+        "perf_mobile": 10.0,
+        "a11y_tracking": 10.0,
+        "competitive": 11.9
+      },
+      "weaknesses": [
+        {
+          "ticketId": "CHG-01",
+          "priority": "P1",
+          "title": "Add comparison FAQ schema targeting RivalPulse migration objections",
+          "pxlScore": 78,
+          "evidenceSnippet": "Comparison section lacks FAQPage JSON-LD markup on /compare/rivalpulse"
+        }
+      ],
+      "scoreHistory": [
+        {
+          "syncedAt": "2026-12-08T09:00:00.000Z",
+          "overallScore": 28,
+          "overallGrade": "F"
+        },
+        {
+          "syncedAt": "2026-12-10T11:30:00.000Z",
+          "overallScore": 94,
+          "overallGrade": "S"
+        }
+      ]
+    }
+  ]
+}

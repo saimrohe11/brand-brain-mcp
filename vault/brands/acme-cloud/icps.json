@@ -1,0 +1,95 @@
+[
+  {
+    "id": "icp-vp-eng",
+    "name": "VP of Engineering / Head of Platform",
+    "role": "VP Engineering at 40–350 person SaaS company",
+    "sophisticationLevel": 4,
+    "awarenessStage": "solution-aware",
+    "jtbdFourForces": {
+      "push": [
+        "AWS/GCP bills grow 20% every quarter with zero visibility into which feature or PR caused the spike",
+        "Friday production deploys trigger slow manual rollbacks and burned engineering weekends"
+      ],
+      "pull": [
+        "Wants per-PR cost attribution and automated canary rollbacks without dedicating 2 SREs to maintain tooling"
+      ],
+      "anxiety": [
+        "Worries connecting a telemetry agent will break production clusters or fail InfoSec SOC 2 review",
+        "Distrusts opaque enterprise contracts with surprise per-node overage fees"
+      ],
+      "habit": [
+        "Exports raw AWS Cost Explorer CSVs once a month and runs bash rollback scripts in Slack war rooms"
+      ]
+    },
+    "stickyVocPhrases": [
+      "we only find out about runaway clusters when finance pings us on the 5th",
+      "YAML sprawl ate half our platform sprint",
+      "just show me which PR broke p99 or spiked RDS"
+    ],
+    "topObjections": [
+      {
+        "objection": "Will connecting AcmeCloud require weeks of Terraform refactoring or risk cluster access?",
+        "counterProofIds": [
+          "PRF-003",
+          "PRF-004"
+        ]
+      },
+      {
+        "objection": "Do teams actually recover enough cloud waste to justify the subscription cost?",
+        "counterProofIds": [
+          "PRF-001",
+          "PRF-002",
+          "PRF-006"
+        ]
+      },
+      {
+        "objection": "How do other DevOps teams rate AcmeCloud reliability after onboarding?",
+        "counterProofIds": [
+          "PRF-005",
+          "PRF-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icp-devops-lead",
+    "name": "Lead DevOps / Staff SRE",
+    "role": "Staff Site Reliability Engineer managing Kubernetes CI/CD",
+    "sophisticationLevel": 5,
+    "awarenessStage": "product-aware",
+    "jtbdFourForces": {
+      "push": [
+        "Alert fatigue from legacy APM tools that page on symptoms instead of isolating the bad commit"
+      ],
+      "pull": [
+        "Wants OpenTelemetry-native traces and 90-second automatic rollbacks tied directly to GitHub PR checks"
+      ],
+      "anxiety": [
+        "Refuses heavy sidecar agents that add >2% CPU overhead or lock telemetry behind proprietary schemas"
+      ],
+      "habit": [
+        "Maintains brittle Prometheus alert rules and manual Helm rollback checklists"
+      ]
+    },
+    "stickyVocPhrases": [
+      "stop sending me 40 Datadog alerts and show the offending diff",
+      "zero vendor lock-in or we walk"
+    ],
+    "topObjections": [
+      {
+        "objection": "Can we keep our data portable in OpenTelemetry format without vendor lock-in?",
+        "counterProofIds": [
+          "PRF-007",
+          "PRF-004"
+        ]
+      },
+      {
+        "objection": "How fast does canary rollback actually trigger under production traffic?",
+        "counterProofIds": [
+          "PRF-002",
+          "PRF-003"
+        ]
+      }
+    ]
+  }
+]

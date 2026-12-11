@@ -1,0 +1,95 @@
+{
+  "lastSyncedAt": "2026-12-09T16:45:00.000Z",
+  "competitors": [
+    {
+      "domain": "lumieredrops.example",
+      "origin": "https://lumieredrops.example",
+      "homepageUrl": "https://lumieredrops.example/",
+      "lastSyncedAt": "2026-12-09T15:20:00.000Z",
+      "sourceRepo": "saimrohe11/competitor-xray",
+      "scores": {
+        "copyStrengthScore": 61,
+        "conversionArchitectureScore": 66,
+        "seoGeoReadinessScore": 58,
+        "vulnerabilityScore": 44
+      },
+      "heroH1": "Unlock Glass Skin Glow Overnight",
+      "heroSubheadline": "Experience our luxury botanical elixir crafted for radiant transformation.",
+      "heroPrimaryCta": "Shop Now",
+      "pricingSummary": "$68 single serum, no bundle tier, $75 free shipping threshold, unopened returns only.",
+      "weaknesses": [
+        {
+          "id": "unopened-returns-friction",
+          "severity": "high",
+          "category": "Pricing & Risk Reversal",
+          "finding": "LumiereDrops only accepts returns on unopened, sealed bottles.",
+          "evidenceSnippet": "Returns accepted exclusively on unopened packaging within 14 days",
+          "sourceUrl": "https://lumieredrops.example/policies/refund-policy",
+          "counterPlay": "Highlight Velora's 30-day empty-bottle guarantee directly above the Add-to-Cart button."
+        },
+        {
+          "id": "missing-active-percentages",
+          "severity": "medium",
+          "category": "Copy & Proof",
+          "finding": "Zero active ingredient concentrations or clinical n-sizes disclosed on PDP.",
+          "evidenceSnippet": "Proprietary luminous botanical blend (exact % undisclosed)",
+          "sourceUrl": "https://lumieredrops.example/products/elixir",
+          "counterPlay": "Lead PDP bullets with 2% bio-identical ceramides and n=64 +41% corneometer data."
+        }
+      ],
+      "mustAvoidCliches": [
+        "unlock",
+        "crafted for",
+        "radiant transformation"
+      ],
+      "martechDetected": [
+        "Meta Pixel (Facebook/Instagram)",
+        "TikTok Pixel",
+        "Klaviyo Email/SMS"
+      ],
+      "scoreHistory": [
+        {
+          "syncedAt": "2026-12-09T15:20:00.000Z",
+          "copyStrengthScore": 61,
+          "conversionArchitectureScore": 66,
+          "seoGeoReadinessScore": 58,
+          "vulnerabilityScore": 44
+        }
+      ]
+    }
+  ],
+  "ownSiteAudits": [
+    {
+      "domain": "veloraskin.example",
+      "lastSyncedAt": "2026-12-09T16:45:00.000Z",
+      "sourceRepo": "saimrohe11/growth-diff-engine",
+      "overallScore": 86,
+      "overallGrade": "A",
+      "mode": "competitive_diff",
+      "pillarScores": {
+        "conversion": 22.0,
+        "copy": 22.5,
+        "seo_geo": 13.0,
+        "perf_mobile": 9.0,
+        "a11y_tracking": 9.0,
+        "competitive": 10.5
+      },
+      "weaknesses": [
+        {
+          "ticketId": "CHG-01",
+          "priority": "P1",
+          "title": "Surface 30-day empty-bottle guarantee badge next to PDP mobile sticky ATC",
+          "pxlScore": 81,
+          "evidenceSnippet": "Guarantee note currently sits below the accordion at scroll depth 72%"
+        }
+      ],
+      "scoreHistory": [
+        {
+          "syncedAt": "2026-12-09T16:45:00.000Z",
+          "overallScore": 86,
+          "overallGrade": "A"
+        }
+      ]
+    }
+  ]
+}

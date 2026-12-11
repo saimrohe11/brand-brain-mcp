@@ -1,0 +1,78 @@
+[
+  {
+    "id": "icp-sensitive-barrier",
+    "name": "Sensitized Actives Recoverer",
+    "role": "Shopper aged 24–42 with stinging/redness after over-exfoliating",
+    "sophisticationLevel": 3,
+    "awarenessStage": "solution-aware",
+    "jtbdFourForces": {
+      "push": [
+        "Skin burns when applying everyday moisturizers due to over-used retinoids and AHA toners"
+      ],
+      "pull": [
+        "Wants clinically backed ceramide hydration with zero hidden essential oils or perfume"
+      ],
+      "anxiety": [
+        "Scared of rich barrier creams clogging pores or triggering breakouts"
+      ],
+      "habit": [
+        "Keeps buying viral TikTok serums hoping the next bottle won't sting"
+      ]
+    },
+    "stickyVocPhrases": [
+      "even plain water stung my face last week",
+      "everything labeled gentle still has lavender oil hidden inside",
+      "i just want something boring that actually calms redness"
+    ],
+    "topObjections": [
+      {
+        "objection": "Will a ceramide serum feel heavy or break out sensitive combination skin?",
+        "counterProofIds": [
+          "PRF-003",
+          "PRF-004"
+        ]
+      },
+      {
+        "objection": "How quickly does hydration measurably improve?",
+        "counterProofIds": [
+          "PRF-001",
+          "PRF-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "icp-minimalist-routine",
+    "name": "3-Step Routine Pragmatist",
+    "role": "Busy professional cutting clutter from a 7-product bathroom shelf",
+    "sophisticationLevel": 2,
+    "awarenessStage": "problem-aware",
+    "jtbdFourForces": {
+      "push": [
+        "Spends $200+/mo on half-used bottles with overlapping ingredients"
+      ],
+      "pull": [
+        "Wants one morning-and-night 3-step kit under $90 with clear usage instructions"
+      ],
+      "anxiety": [
+        "Unsure whether buying a full bundle works if one formula does not suit their skin"
+      ],
+      "habit": [
+        "Re-orders single cleanser from pharmacy without a matched serum"
+      ]
+    },
+    "stickyVocPhrases": [
+      "no more 8-step clutter",
+      "just tell me what order to put it on"
+    ],
+    "topObjections": [
+      {
+        "objection": "What happens if my skin reacts to the bundle after opening it?",
+        "counterProofIds": [
+          "PRF-006",
+          "PRF-002"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+name: CI — Validate, Vault Check & Live MCP Protocol Tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: ['20', '22']
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Validate skill line budgets, links, vault schemas & adapter parity
+        run: node scripts/validate-skill.mjs
+
+      - name: Validate multi-brand Truth Vault
+        run: node bin/cli.mjs validate-vault
+
+      - name: Probe live MCP server inspection
+        run: node bin/cli.mjs inspect
+
+      - name: Run zero-dependency unit, STDIO & Streamable HTTP MCP protocol tests
+        run: node --test tests/*.test.mjs

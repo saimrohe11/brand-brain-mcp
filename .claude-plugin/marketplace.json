@@ -1,0 +1,18 @@
+{
+  "name": "brand-brain-mcp-marketplace",
+  "owner": {
+    "name": "saimrohe11",
+    "url": "https://github.com/saimrohe11"
+  },
+  "metadata": {
+    "description": "Zero-Dependency Multi-Brand Truth Vault & MCP Server for the 4-Repo AI Growth Engineering Suite",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-brain-mcp",
+      "source": "./",
+      "description": "Zero-dependency Node.js v18+ MCP Server (stdio + Streamable HTTP, 2026-07-28 spec) serving verified brand voice, ICPs, offers, proof slots, compliance audits, and synced competitor-xray / growth-diff-engine memory."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "name": "brand-brain-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Multi-Brand Truth Vault & Model Context Protocol (MCP) server wiring verified brand voice, ICPs, offers, social proof, and cross-repo competitive memory into Claude Code, Antigravity, Cursor, Claude Desktop, and Codex.",
+  "type": "module",
+  "bin": {
+    "brand-brain-mcp": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "serve": "node bin/cli.mjs serve --stdio --watch",
+    "serve:http": "node bin/cli.mjs serve --http --port 3333 --watch",
+    "inspect": "node bin/cli.mjs inspect",
+    "sync": "node scripts/sync-adapters.mjs",
+    "validate": "node scripts/validate-skill.mjs",
+    "validate:vault": "node bin/cli.mjs validate-vault",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "json-rpc",
+    "brand-voice",
+    "cro",
+    "growth-engineering",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "codex"
+  ],
+  "author": "saimrohe11",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saimrohe11/brand-brain-mcp.git"
+  },
+  "files": [
+    ".agent/",
+    ".claude-plugin/",
+    ".cursor/",
+    "assets/",
+    "bin/",
+    "examples/",
+    "scripts/",
+    "skills/",
+    "src/",
+    "vault/",
+    "AGENTS.md",
+    "ARCHITECTURE.md",
+    "CHANGELOG.md",
+    "CLAUDE.md",
+    "CONTRIBUTING.md",
+    "GEMINI.md",
+    "LICENSE",
+    "README.md",
+    "install.sh"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "tiers": [
+    {
+      "name": "Starter",
+      "price": 79,
+      "currency": "USD",
+      "billingCycle": "monthly",
+      "annualDiscountPct": 20,
+      "highlighted": false,
+      "bestFor": "Seed to Series A teams monitoring up to 25 services and 1 cloud account",
+      "keyFeatures": [
+        "2-click GitHub App + read-only AWS/GCP IAM connector",
+        "Per-PR compute waste diff comments",
+        "Automated canary rollback alerts",
+        "30-day unconditional money-back guarantee"
+      ]
+    },
+    {
+      "name": "Growth",
+      "price": 249,
+      "currency": "USD",
+      "billingCycle": "monthly",
+      "annualDiscountPct": 20,
+      "highlighted": true,
+      "bestFor": "Scaling Series A–C teams running multi-cluster Kubernetes & automated rollbacks",
+      "keyFeatures": [
+        "Unlimited repositories & up to 10 cloud accounts",
+        "90-second automated canary rollback gates",
+        "SOC 2 Type II audit log exports & OpenTelemetry sink",
+        "Slack + PagerDuty PR-blame routing"
+      ]
+    },
+    {
+      "name": "Scale",
+      "price": 699,
+      "currency": "USD",
+      "billingCycle": "monthly",
+      "annualDiscountPct": 20,
+      "highlighted": false,
+      "bestFor": "High-compliance engineering orgs needing SAML SSO, HIPAA BAA & dedicated Slack channel",
+      "keyFeatures": [
+        "Unlimited cloud accounts & Kubernetes clusters",
+        "SAML SSO, SCIM provisioning & optional HIPAA BAA",
+        "Custom retention policies & 99.98% uptime SLA",
+        "Dedicated Solutions Architect onboarding"
+      ]
+    }
+  ],
+  "trialPolicy": "14-day full-feature free trial on Starter and Growth — no credit card required",
+  "guarantees": [
+    "30-day unconditional money-back guarantee on Starter and Growth plans",
+    "Zero annual lock-in on monthly subscriptions; cancel in 1 click inside billing settings"
+  ],
+  "approvedCtas": [
+    "Start 14-Day Free Trial",
+    "Connect Read-Only Sandbox",
+    "Compare Plans & ROI",
+    "Book Architecture Review"
+  ],
+  "discountGuardrails": "Maximum 20% annual prepay discount; never offer lifetime deals or unapproved >20% promo codes."
+}

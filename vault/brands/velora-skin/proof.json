@@ -1,0 +1,196 @@
+{
+  "entries": [
+    {
+      "id": "PRF-001",
+      "type": "metric",
+      "claim": "Clinically measured +41% improvement in skin barrier hydration after 14 days of twice-daily Ceramide Repair Serum use (n=64 corneometer study).",
+      "numericValues": [
+        "41%",
+        "14 days",
+        "64"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "hydration",
+        "clinical",
+        "barrier",
+        "serum",
+        "efficacy"
+      ],
+      "funnelStages": [
+        "hero",
+        "pdp",
+        "paid_ad",
+        "email"
+      ],
+      "source": {
+        "origin": "Independent BioDerm Lab 14-Day Instrumental Corneometer Study (n=64)",
+        "url": "https://veloraskin.example/clinical/hydration-study-2026",
+        "verifiedDate": "2026-09-14",
+        "expiresAt": "2027-09-14"
+      },
+      "provenanceHash": "3d024e11d63ebb65e4c0b4f9ef04ec4af71838c1866916b660c85b5acfb608e9",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-002",
+      "type": "review_aggregate",
+      "claim": "Rated 4.8/5 across 2,840 verified sensitive-skin customer reviews.",
+      "numericValues": [
+        "4.8/5",
+        "2,840"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "reviews",
+        "rating",
+        "social-proof",
+        "trust",
+        "sensitive-skin"
+      ],
+      "funnelStages": [
+        "hero",
+        "pdp",
+        "checkout",
+        "paid_ad"
+      ],
+      "source": {
+        "origin": "Velora Skin Verified Buyer Review Ledger (Yotpo Verified Orders)",
+        "url": "https://veloraskin.example/reviews",
+        "verifiedDate": "2026-11-20",
+        "expiresAt": "2027-05-20"
+      },
+      "provenanceHash": "c3dca73f4bdb6cbf5fb6ae8a382f41c7d650261499a752c8d7e6b62bf972e305",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-003",
+      "type": "metric",
+      "claim": "92% of 120 sensitive-skin panelists reported zero stinging or visible redness flare-ups in a 28-day consumer perception survey.",
+      "numericValues": [
+        "92%",
+        "120",
+        "28-day"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "redness",
+        "sensitivity",
+        "patch-test",
+        "gentle",
+        "safety"
+      ],
+      "funnelStages": [
+        "pdp",
+        "paid_ad",
+        "email"
+      ],
+      "source": {
+        "origin": "Velora 28-Day Consumer Perception Panel (n=120 self-assessed reactive skin)",
+        "url": "https://veloraskin.example/clinical/sensitivity-panel",
+        "verifiedDate": "2026-10-05",
+        "expiresAt": "2027-10-05"
+      },
+      "provenanceHash": "afcd0f3472c27eb811c6c44fc862ad2fb2a16bc517b01e4b0d4d93db709fd706",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-004",
+      "type": "certification",
+      "claim": "Dermatologist patch-tested non-comedogenic and 100% free of synthetic fragrance, drying alcohols, and essential oils.",
+      "numericValues": [
+        "100%"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "certification",
+        "dermatologist",
+        "fragrance-free",
+        "ingredients",
+        "trust"
+      ],
+      "funnelStages": [
+        "pdp",
+        "checkout"
+      ],
+      "source": {
+        "origin": "HRIPT Patch Test Certificate & Formulation Safety Dossier",
+        "url": "https://veloraskin.example/standards/hript-testing",
+        "verifiedDate": "2026-08-18",
+        "expiresAt": "2027-08-18"
+      },
+      "provenanceHash": "699f9e0dac378e8982938a09911b93eaf895ec40ce29ac29ff79df6fdab4d074",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-005",
+      "type": "testimonial",
+      "claim": "Customer Priya Kulkarni switched from a 6-step acid routine to the 3-Step Calm Barrier Kit and saw tightness disappear within 10 days.",
+      "numericValues": [
+        "6-step",
+        "3-Step",
+        "10 days"
+      ],
+      "quote": "Every winter my cheeks felt raw after washing. Ten days on the cleanser and ceramide serum calmed the tightness without making my T-zone greasy.",
+      "attribution": {
+        "name": "Priya Kulkarni",
+        "role": "Verified Buyer (4th Repeat Order)",
+        "company": "Velora Community"
+      },
+      "tags": [
+        "testimonial",
+        "bundle",
+        "dryness",
+        "winter",
+        "routine"
+      ],
+      "funnelStages": [
+        "hero",
+        "pdp",
+        "email"
+      ],
+      "source": {
+        "origin": "Verified Repeat Buyer Review #VR-88412",
+        "url": "https://veloraskin.example/reviews/vr-88412",
+        "verifiedDate": "2026-11-04",
+        "expiresAt": "2027-11-04"
+      },
+      "provenanceHash": "031bfbab5862f708d21ca3dedf6b4ddc3e634f39a792aeb8ad7beed01a1d147d",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-006",
+      "type": "metric",
+      "claim": "Free carbon-neutral shipping on orders $45+ plus 30-day empty-bottle money-back returns.",
+      "numericValues": [
+        "$45+",
+        "30-day"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "shipping",
+        "guarantee",
+        "checkout",
+        "risk-reversal"
+      ],
+      "funnelStages": [
+        "pdp",
+        "checkout",
+        "pricing"
+      ],
+      "source": {
+        "origin": "Velora Skin Published Fulfillment & Return Policy",
+        "url": "https://veloraskin.example/shipping-and-returns",
+        "verifiedDate": "2026-11-01",
+        "expiresAt": null
+      },
+      "provenanceHash": "d655618fdd8d155467416288bef0a8af0c46b4f0028d72fb65476a5ac3201fca",
+      "status": "verified"
+    }
+  ]
+}

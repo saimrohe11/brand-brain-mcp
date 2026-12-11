@@ -1,0 +1,267 @@
+{
+  "entries": [
+    {
+      "id": "PRF-001",
+      "type": "metric",
+      "claim": "Engineering teams cut wasted AWS and GCP staging compute by 34% within 14 days of connecting AcmeCloud.",
+      "numericValues": [
+        "34%",
+        "14 days"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "roi",
+        "cost",
+        "cloud-waste",
+        "aws",
+        "gcp",
+        "savings",
+        "onboarding"
+      ],
+      "funnelStages": [
+        "hero",
+        "pricing",
+        "paid_ad",
+        "email"
+      ],
+      "source": {
+        "origin": "AcmeCloud Q3 2026 Aggregate Telemetry Benchmark (n=184 production workspaces)",
+        "url": "https://acmecloud.example/benchmarks/q3-2026-compute-waste",
+        "verifiedDate": "2026-10-15",
+        "expiresAt": "2027-10-15"
+      },
+      "provenanceHash": "af7991cacbd32e9722089f15a3e69136dbf39e58f74158c8d737e1a3458990c6",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-002",
+      "type": "case_study",
+      "claim": "FinLedger migrated 48 microservices onto AcmeCloud release gates, saving $48,000 per year while cutting rollback time from 42 minutes to 90 seconds.",
+      "numericValues": [
+        "48",
+        "$48,000",
+        "42 minutes",
+        "90 seconds"
+      ],
+      "quote": "We stopped holding Friday release freezes because every canary anomaly now auto-reverts in 90 seconds with full PR blame.",
+      "attribution": {
+        "name": "Elena Navarro",
+        "role": "VP of Platform Engineering",
+        "company": "FinLedger"
+      },
+      "tags": [
+        "case-study",
+        "rollback",
+        "deployment",
+        "enterprise",
+        "roi",
+        "speed",
+        "fintech"
+      ],
+      "funnelStages": [
+        "hero",
+        "pricing",
+        "email"
+      ],
+      "source": {
+        "origin": "FinLedger Signed Customer Case Study",
+        "url": "https://acmecloud.example/customers/finledger",
+        "verifiedDate": "2026-09-22",
+        "expiresAt": "2027-09-22"
+      },
+      "provenanceHash": "3cf6837b53e20ca362fe07ce178897a91fca7ce0d8c0fed9a24f09f9b89d3fb4",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-003",
+      "type": "metric",
+      "claim": "2-click GitHub App and read-only AWS IAM onboarding completes in 6 minutes with zero YAML or Terraform rewrites.",
+      "numericValues": [
+        "2-click",
+        "6 minutes",
+        "zero"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "onboarding",
+        "setup",
+        "speed",
+        "migration",
+        "yaml",
+        "github",
+        "friction"
+      ],
+      "funnelStages": [
+        "hero",
+        "pricing",
+        "paid_ad"
+      ],
+      "source": {
+        "origin": "AcmeCloud Onboarding Funnel Telemetry (Median time-to-first-trace)",
+        "url": "https://acmecloud.example/docs/quickstart",
+        "verifiedDate": "2026-11-01",
+        "expiresAt": "2027-11-01"
+      },
+      "provenanceHash": "08e39094746afc1e8fe89aff3ddb08635495c1d88bb21207a2a978b0da26c6b9",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-004",
+      "type": "certification",
+      "claim": "SOC 2 Type II audited with zero exceptions and 99.98% measured control-plane uptime over the trailing 12 months.",
+      "numericValues": [
+        "99.98%",
+        "12 months"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "security",
+        "soc2",
+        "compliance",
+        "uptime",
+        "trust",
+        "enterprise"
+      ],
+      "funnelStages": [
+        "pricing",
+        "checkout",
+        "email"
+      ],
+      "source": {
+        "origin": "Schellman SOC 2 Type II Attestation Report & Public Status Archive",
+        "url": "https://acmecloud.example/security",
+        "verifiedDate": "2026-08-30",
+        "expiresAt": "2027-08-30"
+      },
+      "provenanceHash": "cbe7272af00263cb9822365833380777866bc0ef440ec9133320b0aa3dfe4f43",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-005",
+      "type": "review_aggregate",
+      "claim": "Rated 4.9/5 across 312 verified DevOps and SRE reviews on G2.",
+      "numericValues": [
+        "4.9/5",
+        "312"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "g2",
+        "reviews",
+        "rating",
+        "social-proof",
+        "trust",
+        "devops"
+      ],
+      "funnelStages": [
+        "hero",
+        "pricing",
+        "paid_ad"
+      ],
+      "source": {
+        "origin": "G2 Verified Cloud Cost Management Category Snapshot",
+        "url": "https://www.g2.com/products/acmecloud/reviews",
+        "verifiedDate": "2026-11-18",
+        "expiresAt": "2027-05-18"
+      },
+      "provenanceHash": "9a7011aa97f421415b5e89eab7a0527d2e76a6ebfc1022b0c46e9d28c3f7e296",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-006",
+      "type": "testimonial",
+      "claim": "AcmeCloud caught a runaway Kubernetes horizontal pod autoscaler loop on day 3, recovering $19,400/yr in idle node spend.",
+      "numericValues": [
+        "day 3",
+        "$19,400/yr"
+      ],
+      "quote": "AcmeCloud caught a runaway Kubernetes autoscaler loop on day 3 that paid for three years of our Growth plan before procurement even finished reviewing.",
+      "attribution": {
+        "name": "Marcus Vance",
+        "role": "Director of Infrastructure",
+        "company": "CartPulse"
+      },
+      "tags": [
+        "testimonial",
+        "kubernetes",
+        "cost",
+        "roi",
+        "autoscaler"
+      ],
+      "funnelStages": [
+        "hero",
+        "pricing",
+        "email"
+      ],
+      "source": {
+        "origin": "CartPulse Q3 Customer Interview Transcript",
+        "url": "https://acmecloud.example/customers/cartpulse",
+        "verifiedDate": "2026-10-02",
+        "expiresAt": "2027-10-02"
+      },
+      "provenanceHash": "6ab4d1006811418e78e0cca59456fc80050a03e877a2a96573f1aa397cfbd33d",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-007",
+      "type": "metric",
+      "claim": "Trusted by 1,450+ engineering teams across 19 countries with full OpenTelemetry JSON export and zero vendor lock-in.",
+      "numericValues": [
+        "1,450+",
+        "19"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "customers",
+        "scale",
+        "trust",
+        "opentelemetry",
+        "hero"
+      ],
+      "funnelStages": [
+        "hero",
+        "paid_ad"
+      ],
+      "source": {
+        "origin": "AcmeCloud Active Workspace Billing Ledger",
+        "url": "https://acmecloud.example/customers",
+        "verifiedDate": "2026-11-25",
+        "expiresAt": "2027-05-25"
+      },
+      "provenanceHash": "743ffa5aa470e403716d564fa1dde1b68c71509d14a6c3389793e53951101045",
+      "status": "verified"
+    },
+    {
+      "id": "PRF-008",
+      "type": "metric",
+      "claim": "2024 early beta benchmark recorded 22% faster canary rollouts across 30 pilot accounts.",
+      "numericValues": [
+        "22%",
+        "30"
+      ],
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "canary",
+        "beta",
+        "legacy-benchmark"
+      ],
+      "funnelStages": [
+        "email"
+      ],
+      "source": {
+        "origin": "AcmeCloud 2024 Pilot Study (Archived)",
+        "url": "https://acmecloud.example/archive/2024-beta-benchmark",
+        "verifiedDate": "2024-06-10",
+        "expiresAt": "2025-12-31"
+      },
+      "provenanceHash": "9aad6fcbd8d900cd64f96d11479cba8caafd2b6598ba91e2ef67255e7f551133",
+      "status": "expired"
+    }
+  ]
+}

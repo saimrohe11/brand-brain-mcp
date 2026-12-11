@@ -1,0 +1,53 @@
+{
+  "tonePillars": [
+    "Calm & Clinical Clarity",
+    "Transparent Ingredient Percentages",
+    "Zero Miracle-Cure Hype"
+  ],
+  "readingGradeTarget": {
+    "min": 5.0,
+    "max": 8.0
+  },
+  "audienceType": "b2c",
+  "preferredTerms": [
+    {
+      "avoid": "anti-aging",
+      "useInstead": "barrier-supporting",
+      "reason": "Aligns with calm longevity positioning and avoids exaggerated cosmetic cure claims."
+    },
+    {
+      "avoid": "chemicals",
+      "useInstead": "actives",
+      "reason": "Precise formulation language without fearmongering."
+    },
+    {
+      "avoid": "heals sensitive skin",
+      "useInstead": "visibly calms redness and supports the moisture barrier",
+      "reason": "Cosmetic-compliant structure/function language."
+    }
+  ],
+  "forbiddenTerms": [
+    "miracle cure",
+    "cures eczema",
+    "heals rosacea",
+    "prescription-strength",
+    "instant facelift",
+    "fda-approved",
+    "toxin-free",
+    "game-changer",
+    "secret sauce",
+    "magic potion"
+  ],
+  "formattingRules": [
+    "List exact active percentages and free-from testing standards clearly on PDPs.",
+    "Keep sentence reading level concise (Grade 5–8) for effortless mobile skimming.",
+    "Never invent before/after timelines or clinical percentages; use [INSERT: verified cosmetic study] if missing."
+  ],
+  "sampleGoldenLines": [
+    "Formulated with 2% bio-identical ceramides and zero essential oils to cushion dry, tight skin from day one.",
+    "Clinically shown to boost skin barrier hydration by 41% in 14 days without stinging."
+  ],
+  "sampleOffBrandLines": [
+    "This miracle cure serum is an FDA-approved prescription-strength game-changer that heals rosacea overnight."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "tonePillars": [
+    "Operator-to-Operator Precision",
+    "Empirical & Number-Anchored",
+    "Zero Enterprise Buzzwords"
+  ],
+  "readingGradeTarget": {
+    "min": 7.5,
+    "max": 10.5
+  },
+  "audienceType": "b2b",
+  "preferredTerms": [
+    {
+      "avoid": "utilize",
+      "useInstead": "use",
+      "reason": "Plain active verbs lower cognitive load for engineering buyers."
+    },
+    {
+      "avoid": "users",
+      "useInstead": "engineering teams",
+      "reason": "Names the actual buyer and operator persona."
+    },
+    {
+      "avoid": "solution",
+      "useInstead": "platform",
+      "reason": "Concrete product noun instead of vague vendor abstraction."
+    },
+    {
+      "avoid": "seamless integration",
+      "useInstead": "2-click GitHub App and read-only IAM setup",
+      "reason": "Proves setup simplicity with concrete mechanics."
+    }
+  ],
+  "forbiddenTerms": [
+    "unlock the power",
+    "game-changer",
+    "cutting-edge",
+    "synergy",
+    "best-in-class",
+    "single pane of glass",
+    "seamless",
+    "leverage",
+    "skyrocket",
+    "revolutionary"
+  ],
+  "formattingRules": [
+    "Lead headlines with concrete release speed, rollback safety, or compute waste removed.",
+    "Anchor every quantitative claim to a verified entry in proof.json or offers.json.",
+    "Never invent customer logos, quotes, or percentages; emit [INSERT: specific proof needed] when unverified.",
+    "Keep paragraphs concise (2-3 sentences max) and keep you:we pronoun ratio >= 1.8:1."
+  ],
+  "sampleGoldenLines": [
+    "Connect your AWS IAM role and GitHub App in 6 minutes—then spot which pull request doubled your staging bill before Monday.",
+    "Roll back bad Kubernetes deploys in 90 seconds instead of 42-minute war rooms."
+  ],
+  "sampleOffBrandLines": [
+    "Unlock the power of next-gen cloud synergy with our seamless, best-in-class single pane of glass solution.",
+    "AcmeCloud empowers organizations to skyrocket ROI and leverage actionable insights effortlessly."
+  ]
+}

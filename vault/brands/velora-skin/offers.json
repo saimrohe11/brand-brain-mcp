@@ -1,0 +1,57 @@
+{
+  "tiers": [
+    {
+      "name": "Barrier Calm Cleanser",
+      "price": 28,
+      "currency": "USD",
+      "billingCycle": "one-time",
+      "annualDiscountPct": 15,
+      "highlighted": false,
+      "bestFor": "Non-stripping pH 5.2 daily wash for tight or flaky skin",
+      "keyFeatures": [
+        "5% glycerin + oat amino surfactants",
+        "150 mL recyclable aluminum tube",
+        "Fragrance-free & non-comedogenic"
+      ]
+    },
+    {
+      "name": "Ceramide Repair Serum",
+      "price": 48,
+      "currency": "USD",
+      "billingCycle": "one-time",
+      "annualDiscountPct": 15,
+      "highlighted": false,
+      "bestFor": "Targeted +41% 14-day barrier hydration without pore congestion",
+      "keyFeatures": [
+        "2% bio-identical 3:1:1 ceramides + 1% ectoin",
+        "Qualifies alone for free carbon-neutral shipping ($45+)",
+        "Airless pump locks active stability"
+      ]
+    },
+    {
+      "name": "3-Step Calm Barrier Kit",
+      "price": 84,
+      "currency": "USD",
+      "billingCycle": "one-time",
+      "annualDiscountPct": 20,
+      "highlighted": true,
+      "bestFor": "Complete morning & night cleanser + serum + cream ritual (Save 18% vs singles)",
+      "keyFeatures": [
+        "Includes Cleanser, Ceramide Repair Serum & Barrier Cream",
+        "Free carbon-neutral shipping included",
+        "30-day empty-bottle money-back guarantee"
+      ]
+    }
+  ],
+  "trialPolicy": "30-day empty-bottle money-back guarantee on every first-time order",
+  "guarantees": [
+    "30-day empty-bottle money-back guarantee with prepaid return label",
+    "Free carbon-neutral shipping on orders $45+"
+  ],
+  "approvedCtas": [
+    "Shop 3-Step Barrier Kit",
+    "Try Risk-Free for 30 Days",
+    "Add Ceramide Serum — $48"
+  ],
+  "discountGuardrails": "Up to 20% off on Subscribe & Save kits; never use fake countdown timers or medical cure claims."
+}

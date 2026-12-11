@@ -1,0 +1,24 @@
+{
+  "slug": "acme-cloud",
+  "name": "AcmeCloud",
+  "tagline": "Ship zero-downtime releases and cut cloud compute waste by 34% without adding platform headcount",
+  "website": "https://acmecloud.example",
+  "industry": "DevOps & Cloud Cost Telemetry",
+  "businessModel": "b2b_saas",
+  "positioning": {
+    "category": "Autonomous Cloud Cost & Release Telemetry",
+    "forWho": "Series A–C SaaS engineering and DevOps teams running Kubernetes or multi-account AWS/GCP workloads",
+    "uniqueMechanism": "Read-only eBPF + GitHub deploy correlation that traces every dollar of idle compute back to the exact pull request and service owner",
+    "contrarianBelief": "Engineering teams do not need another passive cost dashboard full of alerts—they need automated PR-level guardrails and 6-minute setup",
+    "primaryCompetitors": [
+      "rivalpulse.example",
+      "deploygrid.example"
+    ]
+  },
+  "legalConstraints": [
+    "Never promise 100% uptime or zero-incident guarantees in marketing copy.",
+    "Never guarantee fixed dollar savings without attributing the verified 34% / 14-day benchmark scope.",
+    "Only cite SOC 2 Type II or 99.98% uptime alongside verified proof records in proof.json.",
+    "Never claim HIPAA BAA coverage for Starter tier."
+  ]
+}

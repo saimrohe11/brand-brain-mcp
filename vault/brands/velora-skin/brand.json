@@ -1,0 +1,24 @@
+{
+  "slug": "velora-skin",
+  "name": "Velora Skin",
+  "tagline": "Fragrance-free ceramide barrier skincare formulated with transparent clinical percentages for reactive skin",
+  "website": "https://veloraskin.example",
+  "industry": "D2C Clinical Skincare",
+  "businessModel": "d2c_ecommerce",
+  "positioning": {
+    "category": "Barrier-First Clinical Skincare",
+    "forWho": "Sensitivity-prone skincare buyers exhausted by harsh exfoliants, essential oils, and hidden fragrance blends",
+    "uniqueMechanism": "Triple-weight 3:1:1 bio-identical ceramide, cholesterol, and free-fatty-acid emulsion tested across 64 sensitive-skin panelists",
+    "contrarianBelief": "Compromised skin barriers need three gentle pH-balanced formulas—not a nine-step acid cocktail",
+    "primaryCompetitors": [
+      "lumieredrops.example",
+      "glowbarstudio.example"
+    ]
+  },
+  "legalConstraints": [
+    "Never claim Velora Skin cures, treats, heals, or prevents eczema, rosacea, acne, or dermatitis.",
+    "Never use the terms 'FDA-approved skincare', 'prescription-strength', or '100% wrinkle elimination'.",
+    "Always pair clinical hydration (+41% hydration) with the 14-day, 64-subject instrumental study caveat.",
+    "Never imply dermatologist endorsement beyond verified non-comedogenic/sensitivity patch-test facts."
+  ]
+}

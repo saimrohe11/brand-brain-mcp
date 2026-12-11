@@ -1,0 +1,13 @@
+---
+description: Brand Brain MCP truth enforcement rules for zero-hallucination brand voice, pricing, proof resolution, and legal compliance
+globs: ["**/*"]
+alwaysApply: true
+---
+
+# Brand Brain MCP Rules (Cursor Adapter)
+
+- Always query `brand-brain-mcp` (`get_brand_profile`, `get_pricing_and_offers`, `get_icp_profile`, or `brand://{slug}/full-brief`) before drafting conversion copy, landing pages, PDPs, or emails.
+- Never fabricate statistics, case studies, ratings, customer logos, or guarantees. Resolve `[INSERT: ...]` placeholders via `resolve_insert_slots` (`node bin/cli.mjs resolve-slots`) and leave unverified gaps intact.
+- Run `check_brand_compliance` (`node bin/cli.mjs check <draft> --brand <slug>`) and confirm 0 unverified numeric claims, 0 legal violations, and score >= 80/100 before shipping.
+- Sync `competitor-xray` and `growth-diff-engine` outputs via `sync_ecosystem_artifact` so competitive memory stays current across sessions.
+- Load `skills/brand-brain-mcp/SKILL.md` and only 1–2 relevant reference playbooks from `skills/brand-brain-mcp/references/`.
